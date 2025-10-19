@@ -1,0 +1,5 @@
+train: datasets/demo/images/train
+val: datasets/demo/images/val
+
+nc: 1
+names: ['person']
